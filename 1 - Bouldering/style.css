@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    font-family: "Fugaz One", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Roboto Flex', Arial, sans-serif;
+    margin: 0;
+    background: #fff;
+    color: #222;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    border: none;
+    margin-bottom: 24px;
+}
+
+nav img.logo {
+    height: 32px;
+    margin-right: 16px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    font-weight: 600;
+    margin-right: 24px;
+    font-size: 16px;
+}
+
+nav ul li:last-child {
+    margin-right: 0;
+}
+
+header {
+    margin-top: 32px;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 64px;
+    font-family: 'Fugaz One', sans-serif;
+    font-weight: 700;
+    margin: 32px 0 0 0;
+    line-height: 1.1;
+}
+
+.blue {
+    color: #0082a9;
+}
+
+.subtitle {
+    color: #0082a9;
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 32px;
+    text-align: left;
+    max-width: 700px;
+    margin: 0 auto 0 auto; /* Center align, same as .intro and .steps */
+}
+
+.intro {
+    max-width: 700px;
+    margin: 16px auto 32px auto;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.steps-container {
+    display: block;           /* Change from flex to block */
+    margin-bottom: 32px;
+    gap: 0;                   /* Remove gap */
+}
+
+.info-box {
+    background: rgba(0, 56, 128, 0.8);
+    color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    max-width: 300px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.info-box h3 {
+    margin-top: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.steps {
+    max-width: 700px;
+    margin: 0 auto; /* Center align, same as .intro */
+}
+
+.steps h3 {
+    text-align: left;         /* Ensure heading is left-aligned */
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.steps ol {
+    padding-left: 20px;
+    font-size: 17px;
+    text-align: left;         /* Ensure list is left-aligned */
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    margin: 32px 0;
+}
+
+.banner img {
+    max-width: 700px;
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.footer-bar {
+    background: #0011a9;
+    color: #fff;
+    text-align: center;
+    padding: 16px 0;
+    font-size: 16px;
+    margin-top: 32px;
+    border-radius: 4px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
