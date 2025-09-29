@@ -5,24 +5,25 @@
     font-style: normal;
 }
 
+/* --- ZÁKLADNÍ NASTAVENÍ --- */
 body {
-    font-family: 'Roboto Flex', Arial, sans-serif;
+    font-family: 'Inter', Arial, sans-serif;
     margin: 0;
-    background: #fff;
-    color: #222;
+    background: #101010;
+    color: #f5f5f5;
+    letter-spacing: 0.01em;
 }
 
 nav {
     display: flex;
     align-items: center;
     justify-content: center; 
-    border: none;
-    margin-bottom: 24px;
+    margin-bottom: 16px;
 }
 
 nav img.logo {
-    height: 32px;
-    margin-right: 16px;
+    height: 44px;
+    filter: brightness(0) invert(1);
 }
 
 nav ul {
@@ -43,43 +44,64 @@ nav ul li:last-child {
 }
 
 header {
-    margin-top: 32px;
+    margin-top: 56px;
+    margin-bottom: 40px;
 }
 
 header h1 {
     text-align: center;
-    font-size: 64px;
-    font-family: 'Fugaz One', sans-serif;
+    font-size: 72px;
+    font-family: 'Playfair Display', serif;
     font-weight: 700;
-    margin: 32px 0 0 0;
-    line-height: 1.1;
+    margin: 0 0 18px 0;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    color: #fff;
+    text-shadow: 0 2px 24px rgba(0,0,0,0.25);
+}
+
+.header-underline {
+    width: 100px;
+    height: 5px;
+    background: linear-gradient(90deg, #e6b800 0%, #fffbe6 100%);
+    border-radius: 3px;
+    margin: 28px auto 0 auto;
+    box-shadow: 0 2px 12px 0 rgba(230,184,0,0.15);
 }
 
 .blue {
-    color: #0082a9;
+    color: #e6b800;
+    letter-spacing: 1px;
 }
 
 .subtitle {
-    color: #0082a9;
-    font-size: 28px;
+    color: #e6b800;
+    font-size: 32px;
     font-weight: 700;
-    margin-top: 32px;
+    margin: 0 auto 18px auto;
     text-align: left;
     max-width: 700px;
-    margin: 0 auto 0 auto; /* Center align, same as .intro and .steps */
+    letter-spacing: -1px;
+    font-family: 'Playfair Display', serif;
 }
 
 .intro {
     max-width: 700px;
-    margin: 16px auto 32px auto;
-    font-size: 18px;
-    line-height: 1.5;
+    margin: 0 auto 40px auto;
+    font-size: 22px;
+    line-height: 1.7;
+    color: #fffbe6;
+    background: rgba(20,20,20,0.95);
+    border-radius: 22px;
+    box-shadow: 0 4px 32px 0 rgba(230,184,0,0.08);
+    padding: 36px 40px;
+    border: 1.5px solid #e6b80033;
+    font-family: 'Inter', Arial, sans-serif;
 }
 
 .steps-container {
-    display: block;           /* Change from flex to block */
-    margin-bottom: 32px;
-    gap: 0;                   /* Remove gap */
+    display: block;
+    margin-bottom: 48px;
 }
 
 .info-box {
@@ -99,44 +121,60 @@ header h1 {
 
 .steps {
     max-width: 700px;
-    margin: 0 auto; /* Center align, same as .intro */
+    margin: 0 auto;
+    background: rgba(20,20,20,0.97);
+    border-radius: 22px;
+    box-shadow: 0 4px 32px 0 rgba(230,184,0,0.08);
+    padding: 36px 40px;
+    border: 1.5px solid #e6b80033;
+    font-family: 'Inter', Arial, sans-serif;
 }
 
 .steps h3 {
-    text-align: left;         /* Ensure heading is left-aligned */
-    font-size: 20px;
-    font-weight: 600;
-    margin-bottom: 12px;
+    text-align: left;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #e6b800;
+    letter-spacing: 0;
+    font-family: 'Playfair Display', serif;
 }
 
 .steps ol {
-    padding-left: 20px;
-    font-size: 17px;
-    text-align: left;         /* Ensure list is left-aligned */
+    padding-left: 24px;
+    font-size: 19px;
+    text-align: left;
+    color: #fffbe6;
+    line-height: 1.8;
 }
 
 .banner {
     display: flex;
     justify-content: center;
-    margin: 32px 0;
+    margin: 56px 0 48px 0;
 }
 
 .banner img {
-    max-width: 700px;
+    max-width: 900px;
     width: 100%;
-    border-radius: 4px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-radius: 22px;
+    box-shadow: 0 8px 40px 0 rgba(230,184,0,0.10);
+    object-fit: cover;
+    border: 2.5px solid #e6b80033;
 }
 
 .footer-bar {
-    background: #0011a9;
-    color: #fff;
+    background: #181818;
+    color: #e6b800;
     text-align: center;
-    padding: 16px 0;
-    font-size: 16px;
-    margin-top: 32px;
-    border-radius: 4px;
+    padding: 22px 0 20px 0;
+    font-size: 18px;
+    margin-top: 56px;
+    border-radius: 14px;
     max-width: 700px;
     margin-left: auto;
     margin-right: auto;
+    box-shadow: 0 2px 16px 0 rgba(230,184,0,0.06);
+    border-top: 2px solid #e6b80033;
+    font-family: 'Inter', Arial, sans-serif;
 }
