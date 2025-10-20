@@ -1,0 +1,184 @@
+/* Reset & base */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;color:#07324a}
+.container{max-width:1200px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:32px;justify-content:flex-start}
+
+/* Header */
+.site-header{background:linear-gradient(180deg,#0f86c0 0%,#0b5f86 100%);color:#fff}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand-logo{height:44px;width:auto}
+.brand-block{display:flex;flex-direction:column;align-items:flex-start;margin-right:24px}
+.brand-subtext{font-size:1.05rem;color:#ffd600;font-weight:700;letter-spacing:0.04em;margin-top:2px;margin-left:4px;text-shadow:0 1px 6px rgba(0,0,0,0.10);border-bottom:2.5px solid #ffd600;padding-bottom:1px}
+
+/* Main nav (desktop) */
+.main-nav{margin-left:12px}
+.main-nav ul{display:flex;gap:18px;list-style:none;padding:0;margin:0}
+.main-nav a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 14px;border-radius:8px;font-weight:600;transition:color 0.18s,box-shadow 0.18s;position:relative;margin:0 2px;z-index:1}
+.main-nav a::after{content:'';display:block;height:3px;border-radius:2px;background:#ffd600;position:absolute;left:16px;right:16px;bottom:4px;opacity:0;transition:opacity 0.18s}
+.main-nav a:hover::after, .main-nav a:focus::after{opacity:1}
+.main-nav a:hover, .main-nav a:focus{color:#ffd600;background:none;box-shadow:none;outline:none}
+
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:12px}
+.login{display:flex;align-items:center;gap:8px;text-decoration:none;color:#fff;background:rgba(255,255,255,0.06);padding:6px 10px;border-radius:8px}
+.login-icon{height:18px;width:18px;filter:drop-shadow(0 0 2px #ffd600)}
+.login-text{font-weight:700}
+.avatar{height:36px;width:36px;border-radius:6px;border:2px solid rgba(255,255,255,0.18)}
+
+/* Login form in navbar */
+.login-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    background: rgba(255,255,255,0.06);
+    padding: 6px 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px 0 rgba(255,214,0,0.07);
+}
+.login-form .avatar {
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    border: 1.5px solid #ffd600;
+    background: #fff;
+    object-fit: contain;
+    margin-right: 4px;
+    box-shadow: 0 1px 4px 0 rgba(0,0,0,0.07);
+}
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    padding: 7px 10px;
+    border-radius: 6px;
+    border: 1.5px solid #ffd600;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    min-width: 120px;
+    transition: border 0.18s;
+}
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+    border: 1.5px solid #0f86c0;
+    background: #fff;
+    color: #0b5f86;
+}
+.login-form input::placeholder {
+    color: rgba(255,255,255,0.8);
+}
+.login-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #0f86c0;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px 0 rgba(255,214,0,0.10);
+}
+.login-btn:hover, .login-btn:focus {
+    background: #ffd600;
+    color: #0b5f86;
+}
+
+/* Remove search and mobile nav styles */
+.search, .mobile-nav-overlay, .mobile-nav, .mobile-actions, .nav-toggle, .hamburger {
+    display: none !important;
+}
+
+/* Responsive behavior */
+@media (max-width:900px){
+    .main-nav{display:flex}
+    .login-form input[type="text"],
+    .login-form input[type="password"]{
+        min-width: 80px;
+    }
+}
+
+@media (min-width:901px){
+    .nav-toggle{display:none}
+    .mobile-nav-overlay{display:none !important}
+}
+
+/* Small polish */
+.site-header .container{padding:14px 20px}
+main{padding:28px}
+
+/* Sub-bar styles */
+.sub-bar {
+    width: 100%;
+    background: #156fa3;
+    border-bottom: 2px solid #ffd600;
+    box-shadow: 0 2px 8px 0 rgba(0,0,0,0.04);
+}
+.sub-bar-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 24px 4px 24px;
+    gap: 18px;
+}
+.brand-subtext {
+    font-size: 1.05rem;
+    color: #ffd600;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.10);
+    border-bottom: none;
+    padding-bottom: 0;
+    margin: 10px 0 0 4px;
+}
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.social-icon img {
+    width: 26px;
+    height: 26px;
+    filter: drop-shadow(0 0 2px #ffd600);
+    transition: transform 0.15s, filter 0.15s;
+}
+.social-icon:hover img, .social-icon:focus img {
+    transform: scale(1.13) rotate(-7deg);
+    filter: drop-shadow(0 0 6px #ffd600) brightness(1.2);
+}
+
+/* Odstraním border-bottom z .brand-subtext v hlavním headeru */
+.site-header .brand-subtext {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin: 0;
+}
+
+.social-bar-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 24px;
+    width: 100%;
+}
+
+.brand-subtext {
+    margin: 0 0 0 8px;
+    padding: 0;
+    border-bottom: none;
+}
+
+.sub-bar .main-nav {
+    margin-left: 0;
+}
+
+.sub-bar .main-nav ul {
+    display: flex;
+    gap: 18px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}

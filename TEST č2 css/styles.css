@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body  {
+
+}
+
+.callout-banner{
+   text-align: center;
+   word-spacing: 3px;
+   
+
+}
+img {
+    height: auto;
+    width: 100%;
+    
+}
+
+figcaption {
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+header p{
+    color:green;
+    
+
+}
+
+footer button{
+    text-align: center;
+    padding: 10px;
+}
