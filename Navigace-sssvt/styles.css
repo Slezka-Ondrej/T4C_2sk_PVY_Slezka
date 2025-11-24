@@ -99,6 +99,42 @@ html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-seri
     }
 }
 
+/* Mobile improvements: stack header, column nav, touch-friendly targets */
+@media (max-width:900px){
+    .container{flex-direction:column;align-items:stretch;padding:12px 16px;gap:12px}
+    .brand-block{flex-direction:row;align-items:center;justify-content:flex-start;margin-right:0}
+    .brand-logo{height:40px}
+    .brand-subtext{font-size:0.95rem;margin-left:8px}
+
+    /* Login form becomes full-width row that wraps if needed */
+    .login-form{width:100%;justify-content:space-between;padding:8px 12px;border-radius:10px;margin-left:0}
+    .login-form .avatar{height:32px;width:32px;border-radius:6px}
+    .login-form input[type="text"],
+    .login-form input[type="password"]{
+        min-width:0;flex:1;padding:8px 10px;font-size:0.95rem;margin:0 8px;max-width:none;background:rgba(255,255,255,0.08)
+    }
+    .login-btn{padding:8px 12px}
+
+    /* Sub-bar layout stacks under header and nav becomes column */
+    .sub-bar .sub-bar-content{flex-direction:column;align-items:stretch;gap:8px;padding:8px 16px}
+    .sub-bar .main-nav{width:100%}
+    .sub-bar .main-nav ul{flex-direction:column;gap:6px}
+    .main-nav a{display:block;padding:12px 14px;border-radius:10px}
+
+    .social-icons{justify-content:flex-start}
+}
+
+@media (max-width:480px){
+    .brand-logo{height:36px}
+    .brand-subtext{font-size:0.92rem}
+    .login-form .avatar{height:28px;width:28px}
+    .login-form input[type="text"],
+    .login-form input[type="password"]{padding:8px;font-size:0.92rem}
+    .main-nav a{padding:14px 12px;font-size:1rem}
+    .container{padding:10px}
+    .sub-bar-content{padding-left:12px;padding-right:12px}
+}
+
 @media (min-width:901px){
     .nav-toggle{display:none}
     .mobile-nav-overlay{display:none !important}

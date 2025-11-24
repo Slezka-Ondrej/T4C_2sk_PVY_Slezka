@@ -1,0 +1,28 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 0 50px;
+    height: 60px;
+}
+
+.logo {
+    height: 40px;
+}
+
+.nazev {
+    display: flex;
+    gap: 25px;
+    text-align: left;
+}
+.menu {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.menu li {
+    cursor: pointer;
+}
